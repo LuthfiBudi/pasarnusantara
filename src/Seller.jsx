@@ -9,11 +9,7 @@ const BASE_SALES = 8400000
 const BASE_ORDERS = 146
 const BARS = [['Sen', 32], ['Sel', 48], ['Rab', 40], ['Kam', 74], ['Jum', 56], ['Sab', 64], ['Min', 38]]
 
-<<<<<<< HEAD
 export default function Seller({ seller, setSeller, onHome, onLogout }) {
-=======
-export default function Seller({ seller, setSeller, onHome }) {
->>>>>>> c9d94e8363116a90f52428304021de370724079d
   const [tab, setTab] = useState('dashboard')
   const patch = (p) => setSeller({ ...seller, ...p })
 
@@ -25,10 +21,7 @@ export default function Seller({ seller, setSeller, onHome }) {
             <button key={k} className={tab === k ? 'on' : ''} aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)}>{l}</button>
           ))}
           <button onClick={onHome}>Lihat Toko</button>
-<<<<<<< HEAD
           <button onClick={onLogout}>Keluar</button>
-=======
->>>>>>> c9d94e8363116a90f52428304021de370724079d
         </nav>
       </Topbar>
       <main className="page">
