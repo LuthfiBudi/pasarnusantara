@@ -79,20 +79,6 @@ import Cart from './Cart.jsx'
 import Checkout from './Checkout.jsx'
 import Login from './Login.jsx'
 
-const SELLER0 = {
-  shop: null, // null = belum terdaftar
-  products: [
-    { id: 101, img: 'img/1.jpg', name: 'Bika Ambon Original 500gr', price: 65000, stock: 48, sold: 1200 },
-    { id: 102, img: 'img/4.jpg', name: 'Bolu Gulung Keju', price: 80000, stock: 4, sold: 410 },
-    { id: 103, img: 'img/103.jpg', name: 'Lapis Legit 400gr', price: 95000, stock: 22, sold: 265 },
-    { id: 104, img: 'img/104.jpg', name: 'Pia Medan Kacang Hijau', price: 30000, stock: 0, sold: 90 },
-  ],
-  orders: [
-    { id: 'PN-240915-002', buyer: 'Rani Simanjuntak', city: 'Jakarta Selatan', items: ['Bika Ambon Original 500gr x1', 'Kopi Sidikalang Bubuk 250gr x2'], total: 161000, status: 'baru' },
-    { id: 'PN-240915-001', buyer: 'Budi Hutapea', city: 'Bandung', items: ['Kacang Sihobuk Pedas 300gr x3'], total: 105000, status: 'baru' },
-  ],
-}
-
 // shortcut: state-based page switch, no URL/back-button support; upgrade to react-router when more pages land.
 export default function App() {
   const [user, setUser] = useState(null)

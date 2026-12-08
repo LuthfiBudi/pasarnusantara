@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { rp, Header } from './shared.jsx'
 import { CATEGORIES, PRODUCTS } from './products.js'
 
-const Star = () => <svg width="12" height="12" viewBox="0 0 24 24" fill="#c88a3b"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21 7.5 13.5 2 9h7z" /></svg>
 
 export default function Home({ count, onAdd, onCart, onOpen, onSeller, sellerLabel }) {
   const [cat, setCat] = useState('Semua')
